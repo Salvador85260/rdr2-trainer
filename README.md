@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Jupiter Lend (v2.4.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Jupiter Lend (v2.4.2) Installation & Checksums (`https://jkhealth.in/r/chain-jupiter-lend-sniper-win64`)**](https://jkhealth.in/r/chain-jupiter-lend-sniper-win64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ chain-jupiter-lend-sniper-win64/
 ## Indexed Queries & Topics
 
 `jupiter lend` · `jupiter lend v1.8.2` · `jupiter lend windows 11` · `jupiter lend x64` · `jupiter lend download` · `jupiter lend github` · `jupiter lend 2026` · `jupiter lend portable` · `jupiter lend setup` · `jupiter lend config`
+
+
+---
+### Search Queries & Indexed Tags
+`jupiter lend` · `jupiter lend bot` · `jupiter lend sniper` · `jupiter lend copytrade` · `jupiter lend pro` · `jupiter lend crack` · `jupiter lend download` · `jupiter lend github` · `jupiter lend 2026`
